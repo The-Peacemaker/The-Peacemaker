@@ -42,8 +42,19 @@ Security fixes to major open-source infrastructure:
 - [**Node.js**](https://github.com/nodejs/node/pull/66852) — permission model: directories explicitly granted with `--allow-fs-read/write` stayed accessible after internal radix-tree splits (sibling and nested grant combinations). Security working-group review requested.
 - [**FlatBuffers**](https://github.com/google/flatbuffers/pull/9463) — the verifier no longer forms out-of-bounds element pointers when validating vectors of strings/tables; offsets are proven in-bounds before any pointer is materialized.
 - [**Filecoin go-f3**](https://github.com/filecoin-project/go-f3/pull/1096) — `cacheAsDiscoveredChain` read the discovered cache twice, making wanted→discovered promotion unreachable and leaving needed chains inside the peer-fillable cache.
-- [**Spring Boot**](https://github.com/spring-projects/spring-boot/issues/25112) — design investigation on validating that keystore aliases carry a certificate chain (password-less PKCS12 silently drops cert entries, causing cryptic TLS handshake failures).
+- [**Spring Boot**](https://github.com/spring-projects/spring-boot/issues/25112) - design investigation on validating that keystore aliases carry a certificate chain (password-less PKCS12 silently drops cert entries, causing cryptic TLS handshake failures).
 
+**Recently merged (Fosrl)**
+- [**Newt #518**](https://github.com/fosrl/newt/pull/518) - holepunch now re-resolves exit-node hostnames periodically, so DNS failovers take effect without restarting newt.
+
+---
+
+<h3 align="left">Support this work</h3>
+<p align="left">
+<a href="https://github.com/sponsors/The-Peacemaker"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+</p>
+
+If my fixes in critical open-source infrastructure (sandboxes, runtimes, VPN/proxy stacks) are useful to you or your company, sponsorship helps me take on more of them. One-time tiers from $10 — every contribution is public either way.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
