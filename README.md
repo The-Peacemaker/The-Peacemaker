@@ -34,18 +34,17 @@
 Security fixes to major open-source infrastructure:
 
 **Merged upstream**
-- [**Bazel**](https://github.com/bazelbuild/bazel/pull/29736) — scoped proxy credentials to the requesting host:port, preventing CWE-522 credential bleed in long-lived Bazel server processes. Maintainer-approved and landed upstream with tests.
+- [**Bazel**](https://github.com/bazelbuild/bazel/pull/29736) — scoped proxy credentials to the requesting host:port, preventing CWE-522 credential bleed in long-lived Bazel server processes. Maintainer-approved and landed upstream with tests; acknowledged by Google OSS VRP and awarded a Google Patch Rewards bounty.
 - [**Jupyter Notebook**](https://github.com/jupyter/notebook/pull/7903) — anchored the tree-route regex so `/tree/…/notebooks/…` paths route correctly.
+- [**Filecoin go-f3**](https://github.com/filecoin-project/go-f3/pull/1096) — `cacheAsDiscoveredChain` read the discovered cache twice, making wanted→discovered promotion unreachable and leaving needed chains inside the peer-fillable cache.
+- [**Newt #518**](https://github.com/fosrl/newt/pull/518) - holepunch now re-resolves exit-node hostnames periodically, so DNS failovers take effect without restarting newt.
 
 **In review with maintainers**
 - [**gVisor**](https://github.com/google/gvisor/pull/13982) — implementing Linux ptrace access-mode checking (`PTRACE_MODE_*_FSCREDS` vs `REALCREDS`) across `/proc/[pid]/*` and ptrace-adjacent syscalls, closing the filesystem-credential gap behind setfsuid/setfsgid support. Attack impact independently confirmed in production sandbox deployments.
 - [**Node.js**](https://github.com/nodejs/node/pull/66852) — permission model: directories explicitly granted with `--allow-fs-read/write` stayed accessible after internal radix-tree splits (sibling and nested grant combinations). Security working-group review requested.
 - [**FlatBuffers**](https://github.com/google/flatbuffers/pull/9463) — the verifier no longer forms out-of-bounds element pointers when validating vectors of strings/tables; offsets are proven in-bounds before any pointer is materialized.
-- [**Filecoin go-f3**](https://github.com/filecoin-project/go-f3/pull/1096) — `cacheAsDiscoveredChain` read the discovered cache twice, making wanted→discovered promotion unreachable and leaving needed chains inside the peer-fillable cache.
+- [**MiniJinja**](https://github.com/mitsuhiko/minijinja/pull/1118) — C ABI: `mj_value_as_bytes` now borrows the caller's value instead of taking a copy, fixing a dangling pointer for strings stored inline in `mj_value`.
 - [**Spring Boot**](https://github.com/spring-projects/spring-boot/issues/25112) - design investigation on validating that keystore aliases carry a certificate chain (password-less PKCS12 silently drops cert entries, causing cryptic TLS handshake failures).
-
-**Recently merged (Fosrl)**
-- [**Newt #518**](https://github.com/fosrl/newt/pull/518) - holepunch now re-resolves exit-node hostnames periodically, so DNS failovers take effect without restarting newt.
 
 ---
 
