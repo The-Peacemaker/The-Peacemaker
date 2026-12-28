@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Benedict Chacko Mathew</h1>
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playwrite+Deutschland+Grundschrift&weight=300&size=18&duration=7000&pause=1000&color=9FF700&center=true&width=435&lines=A+PASSIONATE+STUDENT+PROGRAMMER" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playwrite+Deutschland+Grundschrift&weight=300&size=18&duration=7000&pause=1000&color=9FF700&center=true&width=435&lines=GO+%E2%80%A2+RUST+%E2%80%A2+PYTHON+%E2%80%A2+LINUX;BACKEND+%26+SECURITY+ENGINEER" alt="Typing SVG" /></a>
 </a>
 </div>
 <img align="centre" alt="coding" width="" src="https://wallpaperaccess.com/full/8642986.gif">
@@ -17,7 +17,7 @@
 
 - 👯 I’m looking to collaborate on **AI Developers**
 
-- 🤝 I’m looking for **Bug Bounty Hunters to Collaborate**
+- 💼 Available for **short remote freelance contracts**: Go/Rust/Python bug fixes, CI/test rescue, Linux tooling and security reviews
 
 - 📫 How to reach me <a href="mailto:benedictcm1@gmail.com"><strong>GMAIL</strong></a>
 
